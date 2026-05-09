@@ -56,18 +56,18 @@ The goal is to close all tickets after successful validation. But we would like 
 
 ### Ubuntu Resolute 26.04
 * AMD64
-  * [resolute / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20resolute%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20fastdds%22%20label%3Atutorials)
-  * [resolute / amd64 / cyclone](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20resolute%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20cyclone%22%20label%3Atutorials)
-  * [resolute / amd64 / zenoh](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20resolute%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20zenoh%22%20label%3Atutorials)
-  * [resolute / amd64 / connext](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20resolute%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20connext%22%20label%3Atutorials)
+  * [resolute / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Aresolute%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Afastdds%22%20label%3Atutorials)
+  * [resolute / amd64 / cyclone](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Aresolute%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Acyclone%22%20label%3Atutorials)
+  * [resolute / amd64 / zenoh](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Aresolute%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Azenoh%22%20label%3Atutorials)
+  * [resolute / amd64 / connext](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Aresolute%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Aconnext%22%20label%3Atutorials)
 * ARM64
-  * [resolute / arm64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20resolute%22%20label%3A%22chip%3A%20arm64%22%20label%3A%22rmw%3A%20fastdds%22%20label%3Atutorials)
+  * [resolute / arm64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Aresolute%22%20label%3A%22chip%3Aarm64%22%20label%3A%22rmw%3Afastdds%22%20label%3Atutorials)
 ### RedHat 10
 * AMD64
-  * [rhel10 / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20rhel%2010%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20fastdds%22%20label%3Atutorials)
+  * [rhel10 / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Arhel%2010%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Afastdds%22%20label%3Atutorials)
 ###  Windows 11
 * AMD64
-  * [windows11 / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3A%20windows11%22%20label%3A%22chip%3A%20amd64%22%20label%3A%22rmw%3A%20fastdds%22%20label%3Atutorials)
+  * [windows11 / amd64 / fastdds](https://github.com/ros2/lyrical_tutorial_party/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22os%3Awindows11%22%20label%3A%22chip%3Aamd64%22%20label%3A%22rmw%3Afastdds%22%20label%3Atutorials)
 
 ## What if I want to test something else?
 
